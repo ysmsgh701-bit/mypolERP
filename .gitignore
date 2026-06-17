@@ -1,0 +1,40 @@
+# ── 데이터 (로컬 전용, 절대 커밋 금지) ──────────────────────
+data/
+*.xlsx
+*.xls
+*.xlsm
+*.xlsb
+*.csv
+*.db
+*.sqlite
+*.sqlite3
+
+# ── 시크릿 / 환경변수 ─────────────────────────────────────
+.env
+*.pem
+*.key
+secrets/
+credentials/
+
+# ── Python 런타임 ─────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+
+# ── OS / 에디터 ───────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+.vscode/settings.json
+
+# ── Streamlit 캐시 ────────────────────────────────────────
+.streamlit/secrets.toml
